@@ -1,0 +1,8 @@
+#include <stdio.h>
+// Main function - starting point of execution
+int main()
+{
+// Display message on the screen
+printf("Hello, C!");
+return 0;
+}
